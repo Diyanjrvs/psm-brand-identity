@@ -1,6 +1,6 @@
 # Pooya Sanat Maham · Visual identity
 
-[Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/psm-brand-identity/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
+**[Explore the monogram ↗](https://diyanjrvs.github.io/duora-studio/#identity)** · [ساختار لوگو](https://diyanjrvs.github.io/duora-studio/#identity) · [Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/psm-brand-identity/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
 
 [![Official Pooya Sanat Maham monogram and project cover](./cover.png)](https://duoradesign.com/work/pooya-sanat-maham/)
 
