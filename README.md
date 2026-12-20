@@ -7,6 +7,21 @@
 **Logo design and art direction by Diyan Manouchehri** · DUORA  
 [Explore the five-stage presentation](https://duoradesign.com/work/pooya-sanat-maham/) · [See the website application](https://psm-industries.com/)
 
+## My role · Diyan Manouchehri
+
+<a href="https://github.com/topics/svg"><img src="https://raw.githubusercontent.com/github/explore/main/topics/svg/svg.png" width="32" height="32" alt="svg" title="svg"></a> &nbsp; <a href="https://github.com/topics/html"><img src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" width="32" height="32" alt="html" title="html"></a> &nbsp; <a href="https://github.com/topics/css"><img src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png" width="32" height="32" alt="css" title="css"></a> &nbsp; <a href="https://github.com/topics/javascript"><img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="32" height="32" alt="javascript" title="javascript"></a> &nbsp; <a href="https://github.com/topics/python"><img src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" width="32" height="32" alt="python" title="python"></a>
+
+I designed the PSM logo, chose the relationship between the letterforms and directed its presentation on the manufacturing website. I used the same mark at header scale and in the larger brand story.
+
+| Area | My contribution |
+| --- | --- |
+| Logo & brand identity | Developed the P and M monogram, adjusted proportions and reviewed negative space and silhouette. |
+| SVG | Used the original outline to explain the five contours and the relationship between the strokes. |
+| HTML, CSS & JavaScript | Presented the design in five interactive stages on DUORA, with keyboard selection, reading progress and reduced-motion handling. |
+| Python | Added a separate verification script to check the SVG paths and bounds. Python verifies the geometry. The artwork comes from the original design. |
+
+<p dir="rtl">طراحی نشان، تناسب حروف، فضای منفی و کاربرد لوگو در سایت کار من بود. برای نمایش روند طراحی، یک روایت تعاملی پنج‌مرحله‌ای آماده کردم و هندسه فایل اصلی را با پایتون بررسی کردم.</p>
+
 ## From letterforms to a structural mark
 
 I designed the mark around the P and M. The shared upright lets the letters read as one object. Angled edges suggest folded metal, while the open spaces keep the letters distinct in a single color.
