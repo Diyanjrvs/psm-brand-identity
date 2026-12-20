@@ -1,6 +1,6 @@
 # Pooya Sanat Maham · Visual identity
 
-[![Official Pooya Sanat Maham monogram and project cover](https://duoradesign.com/static/duora-v267/psm-logo-case-social-v267.png)](https://duoradesign.com/work/pooya-sanat-maham/)
+[![Official Pooya Sanat Maham monogram and project cover](./cover.png)](https://duoradesign.com/work/pooya-sanat-maham/)
 
 **Logo design and art direction by Diyan Manouchehri** · DUORA  
 [Explore the five-stage presentation](https://duoradesign.com/work/pooya-sanat-maham/) · [See the website application](https://psm-industries.com/)
