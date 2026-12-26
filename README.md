@@ -1,5 +1,7 @@
 # Pooya Sanat Maham · Visual identity
 
+[![Example checks](https://github.com/Diyanjrvs/psm-brand-identity/actions/workflows/checks.yml/badge.svg)](https://github.com/Diyanjrvs/psm-brand-identity/actions/workflows/checks.yml) · [Run locally](#run-locally) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
 **[Explore the monogram ↗](https://diyanjrvs.github.io/duora-studio/#identity)** · [ساختار لوگو](https://diyanjrvs.github.io/duora-studio/#identity) · [Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/psm-brand-identity/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
 
 [![Official Pooya Sanat Maham monogram and project cover](./cover.png)](https://duoradesign.com/work/pooya-sanat-maham/)
@@ -59,3 +61,13 @@ The contour is a construction reference. For final applications, use the approve
 Run `python3 inspect.py` from the repository. The [inspection script](inspect.py) checks five closed paths and 44 vertices inside the original 498 × 533 viewBox. It reads the artwork without rewriting it. The geometry test does not measure optical balance, which needs a visual review.
 
 <p dir="rtl">لوگوی پویا صنعت مهام را با ترکیب هندسی حروف P و M طراحی کردم. در این پروژه نشان می‌دهم که زاویه‌ها و فضای خالی بین خطوط چطور به خوانایی نشان در ابعاد مختلف کمک می‌کنند.</p>
+
+## Run locally
+
+From a clean checkout, use Python 3.10+. The commands use the standard libraries and sample inputs.
+
+```sh
+python3 inspect.py
+```
+
+**Manual check** · Inspect the five paths at small and large sizes. Confirm the gaps between strokes stay open. The Python check verifies coordinates, while the visual check covers legibility.
