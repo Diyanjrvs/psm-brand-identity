@@ -58,7 +58,7 @@ The contour is a construction reference. For final applications, use the approve
 
 ### Inspect the source
 
-Run `python3 inspect.py` from the repository. The [inspection script](inspect.py) checks five closed paths and 44 vertices inside the original 498 × 533 viewBox. It reads the artwork without rewriting it. The geometry test does not measure optical balance, which needs a visual review.
+Run `python3 inspect.py` from the repository. The [inspection script](inspect.py) checks five closed paths and 44 vertices inside the original 498 × 533 viewBox. In file order, the paths must have **11, 4, 4, 6 and 19 vertices**. Moving a vertex from one path to another still totals 44, but fails the per-path check. If a check fails after an SVG export, compare the reported path with the corresponding `d` attribute in [outline.svg](outline.svg). The script checks bounds and counts. A point can move within those bounds without triggering an error, so review the silhouette visually.
 
 <p dir="rtl">لوگوی پویا صنعت مهام را با ترکیب هندسی حروف P و M طراحی کردم. در این پروژه نشان می‌دهم که زاویه‌ها و فضای خالی بین خطوط چطور به خوانایی نشان در ابعاد مختلف کمک می‌کنند.</p>
 
@@ -70,4 +70,4 @@ From a clean checkout, use Python 3.10+. The commands use the standard libraries
 python3 inspect.py
 ```
 
-**Manual check** · Inspect the five paths at small and large sizes. Confirm the gaps between strokes stay open. The Python check verifies coordinates, while the visual check covers legibility.
+**Manual check** · Inspect the five paths at small and large sizes. Confirm the gaps between strokes stay open. The Python check verifies coordinate bounds, while the visual check covers legibility.
